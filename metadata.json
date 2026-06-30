@@ -1,0 +1,6 @@
+{
+  "name": "CivicSphere",
+  "description": "Hyperlocal community problem solver allowing citizens to identify, report, validate, and track local issues with AI analysis and gamification.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
